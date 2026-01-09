@@ -1,0 +1,153 @@
+/* Algemene Stijlen */
+:root {
+    --primary-color: #005a9c; /* Een professionele blauwe kleur */
+    --secondary-color: #e8491d; /* Een accentkleur */
+    --background-color: #f4f7f6;
+    --text-color: #333;
+    --light-gray: #e9ecef;
+    --white: #ffffff;
+    --shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+html {
+    scroll-behavior: smooth; /* Zorgt voor soepel scrollen bij klikken op nav-links */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Navigatiebalk */
+nav {
+    background: #333;
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+}
+
+/* Secties */
+section {
+    background: var(--white);
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+section h2 {
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Tabel Stijlen (voor Logboek) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--light-gray);
+    font-weight: bold;
+}
+
+.vakantie {
+    background-color: #fffbe6;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Opdrachten sectie */
+.opdracht {
+    background-color: #fdfdfd;
+    border-left: 5px solid var(--primary-color);
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.opdracht h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0;
+}
+
+/* Score bolletjes */
+.score {
+    background-color: #28a745; /* Groen */
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.score-average {
+    background-color: #ffc107; /* Oranje */
+    color: #333;
+}
+
+.score-fail {
+    background-color: #dc3545; /* Rood */
+}
+
+.score-pending {
+    background-color: #6c757d; /* Grijs */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: var(--white);
+    margin-top: 30px;
+}
